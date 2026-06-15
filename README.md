@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Benji 👋
 
-<!--
-**b4benn/b4benn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔐 Aspiring Cybersecurity Analyst based in Kiel, Germany
+🎯 Currently working toward: Google Cybersecurity Professional Certificate & CompTIA Security+
 
-Here are some ideas to get you started:
+## 🚀 Currently Learning
+- Google Cybersecurity Professional Certificate (in progress)
+- Linux fundamentals & command line (Kali Linux on VirtualBox)
+- Network security basics
+- TryHackMe rooms (write-ups in my repos below)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills (building)
+- Linux / Command Line
+- Network fundamentals (TCP/IP, ports, protocols)
+- Basic SQL
+- Wireshark / packet analysis
+- Security tools: Nmap, VirtualBox, Kali Linux
+
+## 📂 Featured Repos
+- 🔍 [tryhackme-writeups](#) — notes and walkthroughs from TryHackMe rooms
+- 📘 [security-plus-notes](#) — study notes for CompTIA Security+
+- 🖥️ [home-lab-setup](#) — documentation of my Kali Linux/VirtualBox lab setup
+
+## 🎯 Goal
+Transitioning from automotive mechanics and delivery driving into a cybersecurity career — building hands-on skills one project at a time.
+
+## 📫 Connect
+- GitHub: [@b4benn](https://github.com/b4benn)
+
+
